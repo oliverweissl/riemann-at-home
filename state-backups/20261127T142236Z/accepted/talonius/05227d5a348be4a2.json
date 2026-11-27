@@ -1,0 +1,126 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "05227d5a348be4a2",
+  "machine": {
+    "os": "Linux 7.3.6-3-cachyos",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "cores": 32
+  },
+  "started": "2026-11-26T04:20:57Z",
+  "recorded": "2026-11-27T14:17:42Z",
+  "busy_seconds": 65995,
+  "modules_compiled": 172331,
+  "bitmap_b64": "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",
+  "olean_digest": "dcd097f845d4c57d1499ef689f85cf38bf4549dc9cf0b7570172a9eebeb1cd0a",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "crashes": [
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndTens",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndSeed",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.SchurSm",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.SplitUnramifiedInduction.PolMix",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.GaloisCocycleIntegralAfterScaling",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.NotCongruentZeroIntCastMulPrimePowStatement",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LocalCochainsGlueGlobal",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductDualTwistIsTwoCocycleUnramified",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductCoboundaryMod",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.NormLeOneOfMemCoef",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.UnipotentBlockMatrices.ClosedKernelMinors.ContLv",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ResPlaneSmulEqZero",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsDivisibleChainPrimaryTorsionGroup",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.HeightCommutatorInvariance",
+      "code": 127,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.CoboundaryOfDualCoboundaries",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoefEx",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.MinSwap",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsPrimePowMulDeepCongruenceLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LipschitzPadicHomOfContractionPerLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoLaws",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    }
+  ]
+}

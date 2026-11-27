@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "56f54b94b713e498",
+  "machine": {
+    "os": "Linux 7.3.6-300.fc45.x86_64",
+    "arch": "x86_64",
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+    "cores": 20
+  },
+  "started": "2026-11-27T17:55:01Z",
+  "recorded": "2026-11-27T18:55:42Z",
+  "busy_seconds": 3641,
+  "modules_compiled": 2520,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cPWgUQRTH335kcwnJ3SpBLonixs9gY1AEjYEMmsJC8LQSEUwjIqiNiEVQxw+usNCITSqJhYW2FhYpctpGES0UVMgJgmBjYhIMOZNxZnfv3L2PZC8maMj/BzfszM7s7Jt982bnzd4QgcjoS3o12w21UBpTAfer6kmRs/RC7CpNqotQjJNJkbIpImU1yxwBAAAAAAAAAAAAAAAAAAAAAACgMmvL/yG3DHlvpr4KJQcrBBM9GQAAAAAAAABWM7G/mzk6aEEAVhlc+m+0RZWcji/gJe2Vv4yGJgbLDHMHvx6duFnGL+nk//ZlS3VdW/JnMFlku8rF8sqclH95c8qPmMx+E28trt2y/dzn9HY96kAM/i1batAGAAAAAAAArBpqaVoU2MizMsx1u2c+ie78dO+VOHW55nTH/R99x94eHRfDd4XoFuo0V6U6o9fm1O37uv/Ocf3U64vWT9GdG52dE2I2NytEI/XPiRA/VZAITEED259o3iw1thxelXoVHKqteD7jb52ixIlX8CSXcQhpWmHblXwZZ9DfR8aN7HDaudv+kmtiIqcSDS8rm3JTR1UwJA6O9Y37gmfOWHZgN5f5vQOTLX5lrTe7qF8eW9+IJWXJBpV4mNYlA1vDNFN2u0bspEHWtsw9auu7GnqOxQ3/KJywLp9PNoTu36EU5QU3iNqbvfjjhiOJNhpIy6SOQDsEiXFzEc79kgd2Q0n0hNjITq/m0L32e7GmRtVEbNCNPKdb592c9qEYmc97ZS+x6mErggrAvpTve3y+pZV4x+2hTKCLfxfDm8z0pan3iV9ih7HVfba/hOE/ZaUSVqA7MS3gzjJ5YK3GdooqslTXCvpzObOX/ZNCq6rcWSVn1UwnFrHNVdaIOBQsHVeWzflnemJLP6cbfbf+7qSd8/Xp2UTOHzcCeC1m1zTpUh9eGhSyNZ3pFjrq2pVeI2VR/YY9NwsqkNJ8W6G7wnBX9zxDy7qkApoxZTm1mG66J9ZcdQLaw6nfjvp8xisvRRZprSMH69lQx4uX9kB5viaszEwr3flrS0xnatEjSbyx+BIdrtgyUHKbps7tP4b/gPZH8Vh5LzSTLdIwqPR7wB/0zs6MiI+jYmEST69Q4ZkpYyBqEw+POFKUyPrEN/M5sVsejBVeYAAAoBI3ep0YfdDa2tNTcg2M9RBPUZKW+POTbDXj/YNgpGG+nHurf2fhB3amiPEL7PD1a/oJh9uDWtI16hll17n4PDyTk4a7qXQOU8boO57EmholK89C5ry7ZOEXrVTRpWllfCnwG8xiTqeLVQAA",
+  "olean_digest": "9dca8147a2a7d51b19e853b81df925b90441414544abcdd43eeadd9926b9814c",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

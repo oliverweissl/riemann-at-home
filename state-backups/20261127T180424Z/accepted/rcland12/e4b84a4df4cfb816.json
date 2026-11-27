@@ -1,0 +1,25 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "e4b84a4df4cfb816",
+  "machine": {
+    "os": "Linux 6.8.0-146-generic",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz",
+    "cores": 96
+  },
+  "started": "2026-11-27T08:24:41Z",
+  "recorded": "2026-11-27T17:55:02Z",
+  "busy_seconds": 34221,
+  "modules_compiled": 173538,
+  "bitmap_b64": "H4sIAAAAAAACA+2az4vcVBzAY6sMaHFWb54G9OCxBZH2ID4vrngqnrwIq/+APXgoKOxbFfYiqAcvpbQRPHgQqeChVZHMbgUPCjmJSKHPVdz4A8lKamfSJO9rfs3kJXkv85LM6qx8P4fdZJK8X9/v+/5KAJAjAkv+UOVlHgnH2c0ZgXYPnIJzA8CyslM3bgdBEOT/j9vxMYVFHv3oFCeR+nnKyxbaauEMdJjMj8zZHEPhcqhyBflozPks/HYDCcszIQ3+xPSp+4umhwJld3rCZcqLnDm+KCoSCiIy9zrrlSdKOluXie4jJUVZmlZTHbduPyb7lTQ9Ekm7KenNDYX0Ai0N1iXosr8d6SbU7zyeLt2GEY+l5ysbrih+XX8Dt4cJs6O0UVoRl6fsVTGgUCZIO1xsoJza01a1Q19rJqVHmK3QxMG0YhRqY5s2bikdnJb3h9VZsn5RtHzgI0Wbfk2HTWfhlLx8CZ3WYmpF2ezI/YatVNPiaSboQP7jpkxBzL6LXDNEO0A4cRVLSeI1+yqRv3s9Hu01MzMdacuOwop48e8f0GK/hERj99/UjA8CqQ8hDbGIRqIYlA+DxZHIpJf7ah8MfAv2XJoX2rQWlc394EldX0fr3mWjTcdm33Xo1EBNJR/aVwWq+i4pXGgDul5PFc9nrSd7elEInc+YTrqFSY2Q8cJbrgz2VyLtCQ63F17drqxqOczG8NXVy4+O31pGhmeLuyPTgvQvqfrOjTtaiRsXNlbjGA4U7tdUR+Adw0WLgbcDPFA05NCSJaANEUe14Z6KEojWyXJrxtbSkK4dtUgcidIFukvLR1IuCvGNlU8rvNMp3OS8eif9L02I0iS7pmRCe59rxB6F7aUyr0S8Tm4vEPXBXJTOdk43aTdj6lcF6cCRxOk9+Cichc5/LS96l2cZS9zj5vIGiCDLyrpxCRAEQRAEQRAEWWqScfZy+p/k5/eVco96OcSaH33SkC0zSIoiSSUoHLrwQ6WIx5OLWZUhrxYlrwPjw7Ob2bOz2sHrb4tZP5UPKe/UgUmUFGKsd4heav9pm5KAp64vuMlUfGG9ePE2hemKgQxrlbJAzAQxF0QQBPlXcaLer8UQZDVxi3BspSLS6YoMJI7IIjeO7H4GeO83//w6rH8HLhmDmYZqPLhkXUyDtA0aR2fsSh6v2fSQ1vP0amrR+ZuTj/zft3eLwPjkT7I38EEporbZyNgav/iwEcKAlyY5i3XPvZYuKDWM/ONrH0pB9bk3yHD96Q/fig8HRsFWftM32Y2vxPabE+tLF/gfc72/aklFROHxV/+ux+B8pgybjx57buf7B86srZ15abA1uPbCaLBqwgia8h5Wna6IzmtTK0//FFnNJck3ZHcZufx8QJD+XBfeyNvttgR4B03XJ/KCh0R1nabPTyjZhsuk4XMkXikyHB/XDVG1OpAXFIpY1Avq7ZlWqL2MPClp0KknnZ/qgzGtD0MGJff9/L4oJtX4qLYJmq8IryzQ7MA4dcI46KVhbKE4xAhBpPaxiN1wcypPv9w4F28evjwtRiBbuXevCob5ay0h2QpdgD2Zps5PZbvi1Bj01kVTrHZLMQ2NJ06EgCAIcrThQD4D+j6wCwC34CR75M/h3U+9uXZvBIx5GxB8cc+zt62hMT5mrD24u/fx/QeJl2LPqI0zgiAIgiAIgiACt3EJEOQIw5LKopUcpWVSTtNUmNHx7q/RYWXpCCLB+Afi8/Jgi1UAAA==",
+  "olean_digest": "1ada938680024b2760c2bd9bb690c259b07008ca2ce671bcc2420e301974ef6f",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Russell Land"
+}

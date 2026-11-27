@@ -1,0 +1,126 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "05227d5a348be4a2",
+  "machine": {
+    "os": "Linux 7.3.6-3-cachyos",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "cores": 32
+  },
+  "started": "2026-11-26T04:20:57Z",
+  "recorded": "2026-11-27T14:27:51Z",
+  "busy_seconds": 66604,
+  "modules_compiled": 173962,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cvW/UMBTAAx1OAomWDaYbGRlYOiCZBdYKITYkxF/A2AGpLgztgERnkCADAwMDIBa2UMTEchNCiI+0QjQIqXLhKuVCEpskvvTsXOxzPvoF7zdcc7k4fnl+fh8+9xgDDglu+oKVH9NYOOYXc0LjHihmJPnjOPwtSe4DAAAAKCAKj9xd81JXyt9E6vaYyh7aqRAMTPB3YobNMu8uSJNEjC1VKBhKY3v5maCaIJH8JEgbTzD7bhihmLI7/SjpxOUfUtcLuE74hSgShsher20gfXGkuV580yayjmqZp8LkJtI7V3YW6ZrEpd1IdvNJMXqh3oIrgWloqgkRr6EjSB4XL7EuTUYvkGaM6sbz6Yws2m9Iagvg5dMcF4arYE62+ha2cjJh1osmOyhvrLVT7DAwehapidtTWGJnkGe7vkK2gXZKGWmVmLpkUXeB6CAbZdHVBA+iHSGGUi8vm3QxJmLAWkd2O+Vxo6c001HrUcvzudwLDUUzU7K/yhBFROE0UKKzt6nqCQ+c3G9ld/Z8wT0KgbGfnH+Md+aLEyHSIAT6snrLXarOgRsUiqF8GE7ORPxG4aueJtow4k1kGuuwFF2c1CTmqvRkN9VDrRuMRdXTG+Mh3CxyGmdhk60Aaw0vcFvQVsEDDZ8Y+/XSJC3o9cRLnnU29rd+Wc/1azOye73Q4nR1i57D1qavxKw+mtrW5sKG/qAnzg5uBdkrKiZz1wdGhRsVJhYpeGPJ4LcUnstWO/CaY+a4rL/KkkTZLb2RhyVPkArZNZsNTkNDCUXv5JAxZ+tUqnQMYgVShkCvTj2i9oD3hfzGGT5W9KfYr2fiXyktXon304VUc8nrDwxyjwm+F/Wrhz1X6oRmzVErz1/Mm3BYbdldnPO4xYq0suBNrpLETqJpE+HjKE+df7VfIslVRktrDvpp0N8FRwkARlU3qAAAAAAAAAAAgFaLjLlHTFxMOy7VHqGm+H2uqZZdli6KpCtB0TRhHwuLeDT90BNXi1ByLjmcW+Bt87WD2/fEqh+XV+T9fO3CzxZinBVkVtq/rLIk0FevL5D0UQJBX3S0ltgzHQY0HWsWbzDUggAAAHuLFzMHdtIDwB5mpIMDIkiSkW2mf7/xY5/577ONIXacvqfhw2SnWJgnpi6rmvL9I8x/Zk+Dn0tvqn3x1mNdy7pgWdapm1NU+vYOy9/FYssqd8D4Dpq+dPHJ3eSwY41YHH68wquLW4R9Zb+/nGXH1kLW8GtWfObo5dUPJ2dnZmZvdBY7r651OwdtMEJd3eOKF9K84uNnqW+2Q8TJttsrdmeU7KA4Yg3HLwDHBgAAcBCpvhkRRfss8lUYNQAADj98o/qL7J8s80T8CivsJ01S7/k0TffjE9ugMgAAAAAAAAAAAID9R7+p6Ig/gMgh737Eu1ilA0AR6y/2ta7Bi1UAAA==",
+  "olean_digest": "abe6761312ddfa451ef286454a5646db777eca359e9310e630ebc10ddcdd519b",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "crashes": [
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndTens",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.IndSeed",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IwahoriBlocks.IwahoriCentralBorel.SchurSm",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.SplitUnramifiedInduction.PolMix",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.GaloisCocycleIntegralAfterScaling",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.NotCongruentZeroIntCastMulPrimePowStatement",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LocalCochainsGlueGlobal",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductDualTwistIsTwoCocycleUnramified",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.CupProductCoboundaryMod",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.NormLeOneOfMemCoef",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.UnipotentBlockMatrices.ClosedKernelMinors.ContLv",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ResPlaneSmulEqZero",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsDivisibleChainPrimaryTorsionGroup",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.HeightCommutatorInvariance",
+      "code": 127,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.CoboundaryOfDualCoboundaries",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoefEx",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.MinSwap",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsPrimePowMulDeepCongruenceLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AbelianVarietyTheory.Proofs.FoundationProofs.LipschitzPadicHomOfContractionPerLevel",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    },
+    {
+      "module": "Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.InductionEstimates.IntegralCompression.ContinuousEntryCharacters.CoLaws",
+      "code": 1,
+      "at": "2026-11-27T11:04:49Z"
+    }
+  ]
+}

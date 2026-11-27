@@ -1,0 +1,24 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "5125b77cca9ce0ee",
+  "machine": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+    "cores": 8
+  },
+  "started": "2026-11-27T08:29:19Z",
+  "recorded": "2026-11-27T17:46:53Z",
+  "busy_seconds": 3589,
+  "modules_compiled": 1936,
+  "bitmap_b64": "H4sIAAAAAAAC/+2cO2gUQRjHv32YrI/crRDCqUU2PkAtNI1BUXKjpFLBs7CxMZBCBJEgiIWajDFEsUohaKHhLC2tLBRug6UIsbIIJisIig+iBE1I7m7cud2723vmLjlBvf+v2J2d93zzzfexs8MSgeoo+aDa0IrNYPWWd2PywmVTbmpfLBvdQFiP33CA9ZUyW26HFFKVo+vVEVOvWq/h3XjmqtfSEz0nTh1aBgAAAAAAAAAAAAAAAAAAAAD4X+BKpZTsp1Er99hdlJKH5YNm6UfeUraumKOl4SMd1dye6SqmHIBaMP+iviiYDgAAAAAAAEAzYKycpdo5dgsSBKDJsMk0V7trgl1S8Pc4P6mNQf9mlvNrRRrLM0Ws4lxKJY9pvgltq+g5DczCP8POdZABAAAAAAAATUMrLQohhrPvgc7cTGI5mglfp4N+LHstzl1VFLo1YhIjLjqJ7KgQh938bllR18GXQxaFZEMD6oKILs+m0sKjjcaT7i37KDRakP0KN9l02CkhkuLdATH/JRg9mJmlhBTM8zmKd+Wnz3svjwux4h6Und425YWmRZTGGaOWzyaLTNKmkCx7kXVkX9zlIcct5JzXiKc2UnTf5FPquna9zJt+RTpKo+KhwsK/UkcudMbvR8Y0om6rnVmWOxQzVLiZwYPbDhvcbm4wclsM4+Ua1srsiPzQyCH7CbETp3LDyzPlPXW0SUUfcE4ru4le3nl4o9sk/mDquBG7N9l/uZVaZ3CmKqgA7EN5efBqn1ZC3XcTtms+7N4RX9fi2/WxKz/fhonv1XZ5cY7mbyExypxrHaTclEt8a6NzqdIKlT+Sq1syOZDAWW1WKimiq5ZJLWdwh9Yo98UGGcS0NOIlrqCR/KldwJx+9QWk4juNZ/PTqdmrIimChL2esLK1qapZ0N1IQH3tzna6LXVIzaS6GmUy/7dZ9ELptUOGE6Vf34a0r7GJj6JNGS6ouY9v1ms8le0UL658wKxZHNVgBUuEj/pjZ95geOlfxbJryihpQVE9iVRpjJjqlvnkunCKeJ6K71l6lZ5+NHPGoB5XgR05LdHalqNoDT+uT+f5Dj/wfQ1rGQDQNPRbhjSS1tjPHRkLxmOr91+VCjpaHZVMBB82Vct5sP6fMvJj+2PE+CV28uawetbiZlyJZIy6Le06F+8TS8uulW8vKaiUcaSWN2JFekluFQqC5xxg2uslK/RbsaKq/wk4/QZCn9sOi1UAAA==",
+  "olean_digest": "be8b2800872ab7b6e1d206746cb6947d99351cec387a03d1c45cd903032cb122",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}

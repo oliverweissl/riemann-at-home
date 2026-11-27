@@ -1,0 +1,25 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "proof": "300k",
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "build_folder": "/opt/riemann-at-home/grh",
+  "build_id": "d9b4a5ace2cd9bce",
+  "machine": {
+    "os": "Linux 7.3.6-300.fc45.x86_64",
+    "arch": "x86_64",
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+    "cores": 20
+  },
+  "started": "2026-11-27T16:51:26Z",
+  "recorded": "2026-11-27T17:31:57Z",
+  "busy_seconds": 2431,
+  "modules_compiled": 572,
+  "bitmap_b64": "H4sIAAAAAAAC//v/HwZ+wxj/gPj+///1tb9O/YPL7gcL//8LxD9cHd6ABJ7/ifx/kqNBxPHy+loGARYGMDj08Pv/7/8vn3r5MmXqEpYD/x2aHBhYAMX5t15lAAAA",
+  "olean_digest": "2455fd2db280fefd7a86296739d8200ac7ee05bcfc6bd25cbae2358482a3e3bd",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false
+}
